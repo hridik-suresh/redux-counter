@@ -8,7 +8,7 @@ const counterSlice = createSlice({
       state.count += 1;
     },
     decrement(state, action) {
-      state.couont -= 1;
+      state.count -= 1;
     },
     reset(state, action) {
       state.count = 0;
